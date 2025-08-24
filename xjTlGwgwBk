@@ -1,0 +1,12 @@
+```python
+import random
+
+for i in range(10):
+    num = random.randint(1, 100)
+    if num % 2 == 0:
+        print(f"{num} là số chẵn")
+    else:
+        print(f"{num} là số lẻ")
+
+print("Chào mừng đến với chương trình random số chẵn và lẻ!")
+```
